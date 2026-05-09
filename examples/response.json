@@ -1,0 +1,11 @@
+{
+  "title": "Sales by Country",
+  "chartType": "bar",
+  "jsx": "<ResponsiveContainer width=\"100%\" height={360}><BarChart data={data} margin={{ top: 16, right: 16, left: 0, bottom: 8 }}><CartesianGrid strokeDasharray=\"3 3\" /><XAxis dataKey=\"country\" /><YAxis /><Tooltip /><Legend /><Bar dataKey=\"sales\" fill=\"#0f766e\" radius={[8, 8, 0, 0]} /></BarChart></ResponsiveContainer>",
+  "data": [
+    { "country": "United States", "sales": 182400, "orders": 420 },
+    { "country": "Germany", "sales": 132100, "orders": 365 },
+    { "country": "India", "sales": 154300, "orders": 401 },
+    { "country": "Japan", "sales": 119800, "orders": 298 }
+  ]
+}

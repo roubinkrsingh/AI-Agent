@@ -1,0 +1,9 @@
+{
+  "name": "chart-renderer-backend-tools",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@babel/parser": "^7.27.5"
+  }
+}
+
